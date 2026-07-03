@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.py[cod]
+logs/
+data/raw/*
+data/processed/*
+models/*
+!.gitkeep
+.env
+.DS_Store
+.idea/
+.vscode/
+checkpoint/
+metastore_db/
+derby.log

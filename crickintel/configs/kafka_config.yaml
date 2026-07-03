@@ -1,0 +1,9 @@
+kafka:
+  bootstrap_servers: localhost:9092
+  starting_offsets: latest
+  checkpoint_dir: data/processed/checkpoints
+
+topics:
+  live_events: live-match-events
+  recommendations: player-recommendations
+  win_predictions: win-predictions

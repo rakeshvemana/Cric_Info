@@ -1,0 +1,18 @@
+project:
+  name: CrickIntel
+  environment: local
+
+paths:
+  local_json_dir: ../all_json
+  local_processed_dir: data/processed
+  local_models_dir: models
+  local_dashboard_state: data/processed/live_state
+  hdfs_raw_json: hdfs://localhost:9000/crickintel/raw/json
+  hdfs_processed_deliveries: hdfs://localhost:9000/crickintel/processed/deliveries
+  hdfs_features: hdfs://localhost:9000/crickintel/features
+  hdfs_models: hdfs://localhost:9000/crickintel/models
+
+cricket:
+  default_balls_per_over: 6
+  death_overs_start: 16
+  powerplay_overs: 6

@@ -1,0 +1,20 @@
+# Streamlit Configuration for CrickIntel Dashboard
+# Place this as .streamlit/config.toml in your Streamlit directory
+
+[theme]
+primaryColor = "#0969da"
+backgroundColor = "#f6f8fa"
+secondaryBackgroundColor = "#ffffff"
+textColor = "#1d2d3d"
+font = "sans serif"
+
+[client]
+showErrorDetails = true
+toolbarMode = "viewer"
+
+[logger]
+level = "info"
+
+[ui]
+hideTopBar = false
+hideSidebarNav = false
